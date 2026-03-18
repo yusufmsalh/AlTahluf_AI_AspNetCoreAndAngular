@@ -1,0 +1,11 @@
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Domain\bin\Debug\net8.0\OrgCompany.Domain.deps.json
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Domain\bin\Debug\net8.0\OrgCompany.Domain.dll
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Domain\bin\Debug\net8.0\OrgCompany.Domain.pdb
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Domain\obj\Debug\net8.0\OrgCompany.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Domain\obj\Debug\net8.0\OrgCompany.Domain.AssemblyInfoInputs.cache
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Domain\obj\Debug\net8.0\OrgCompany.Domain.AssemblyInfo.cs
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Domain\obj\Debug\net8.0\OrgCompany.Domain.csproj.CoreCompileInputs.cache
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Domain\obj\Debug\net8.0\OrgCompany.Domain.dll
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Domain\obj\Debug\net8.0\refint\OrgCompany.Domain.dll
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Domain\obj\Debug\net8.0\OrgCompany.Domain.pdb
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Domain\obj\Debug\net8.0\ref\OrgCompany.Domain.dll

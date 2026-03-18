@@ -1,0 +1,17 @@
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\obj\Debug\net8.0\OrgCompany.Infrastructure.csproj.AssemblyReference.cache
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\obj\Debug\net8.0\OrgCompany.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\obj\Debug\net8.0\OrgCompany.Infrastructure.AssemblyInfoInputs.cache
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\obj\Debug\net8.0\OrgCompany.Infrastructure.AssemblyInfo.cs
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\obj\Debug\net8.0\OrgCompany.Infrastructure.csproj.CoreCompileInputs.cache
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\bin\Debug\net8.0\OrgCompany.Infrastructure.deps.json
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\bin\Debug\net8.0\OrgCompany.Infrastructure.runtimeconfig.json
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\bin\Debug\net8.0\OrgCompany.Infrastructure.dll
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\bin\Debug\net8.0\OrgCompany.Infrastructure.pdb
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\bin\Debug\net8.0\OrgCompany.Domain.dll
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\bin\Debug\net8.0\OrgCompany.Domain.pdb
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\obj\Debug\net8.0\OrgCompa.38F904E8.Up2Date
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\obj\Debug\net8.0\OrgCompany.Infrastructure.dll
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\obj\Debug\net8.0\refint\OrgCompany.Infrastructure.dll
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\obj\Debug\net8.0\OrgCompany.Infrastructure.pdb
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\obj\Debug\net8.0\OrgCompany.Infrastructure.genruntimeconfig.cache
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Infrastructure\obj\Debug\net8.0\ref\OrgCompany.Infrastructure.dll

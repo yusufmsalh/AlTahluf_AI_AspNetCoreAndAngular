@@ -1,0 +1,15 @@
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\bin\Debug\net8.0\OrgCompany.Application.deps.json
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\bin\Debug\net8.0\OrgCompany.Application.dll
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\bin\Debug\net8.0\OrgCompany.Application.pdb
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\bin\Debug\net8.0\OrgCompany.Domain.dll
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\bin\Debug\net8.0\OrgCompany.Domain.pdb
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\obj\Debug\net8.0\OrgCompany.Application.csproj.AssemblyReference.cache
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\obj\Debug\net8.0\OrgCompany.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\obj\Debug\net8.0\OrgCompany.Application.AssemblyInfoInputs.cache
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\obj\Debug\net8.0\OrgCompany.Application.AssemblyInfo.cs
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\obj\Debug\net8.0\OrgCompany.Application.csproj.CoreCompileInputs.cache
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\obj\Debug\net8.0\OrgCompa.115D43C8.Up2Date
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\obj\Debug\net8.0\OrgCompany.Application.dll
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\obj\Debug\net8.0\refint\OrgCompany.Application.dll
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\obj\Debug\net8.0\OrgCompany.Application.pdb
+E:\freelancing\Al-tahluf\OrgCompany_Backend\backend\OrgCompany.Application\obj\Debug\net8.0\ref\OrgCompany.Application.dll

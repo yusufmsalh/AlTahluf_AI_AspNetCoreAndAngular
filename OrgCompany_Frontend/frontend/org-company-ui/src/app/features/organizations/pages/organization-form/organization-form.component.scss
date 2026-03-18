@@ -1,0 +1,12 @@
+.field-wide { flex: 2 1 400px !important; }
+
+.required-star { color: #d32f2f; }
+
+.loading-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 0;
+  color: #757575;
+  gap: 16px;
+}

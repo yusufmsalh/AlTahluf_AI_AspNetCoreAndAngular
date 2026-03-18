@@ -1,0 +1,135 @@
+<div class="page-container">
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <h1>
+      <mat-icon style="vertical-align:middle;margin-right:8px">{{ isEditMode ? 'edit' : 'add_circle' }}</mat-icon>
+      {{ isEditMode ? 'Edit Company' : 'Add New Company' }}
+    </h1>
+  </div>
+
+  <!-- Loading -->
+  <div *ngIf="isLoading" class="loading-wrapper">
+    <mat-spinner diameter="48"></mat-spinner>
+    <p>Loading company details...</p>
+  </div>
+
+  <!-- Form Card -->
+  <div class="card-container" *ngIf="!isLoading">
+    <form [formGroup]="form" (ngSubmit)="onSave()" autocomplete="off" novalidate>
+
+      <!-- Organization Selector + Get Details Button -->
+      <div class="form-row org-row">
+
+        <mat-form-field appearance="outline" class="field-wide">
+          <mat-label>Organization <span class="required-star">*</span></mat-label>
+          <mat-select formControlName="organizationId">
+            <mat-option>
+              <input class="org-search-input"
+                     placeholder="Type to filter..."
+                     formControlName="orgSearch"
+                     (click)="$event.stopPropagation()">
+            </mat-option>
+            <mat-option *ngFor="let org of filteredOrganizations" [value]="org.id">
+              <strong>{{ org.code }}</strong> — {{ org.name }}
+            </mat-option>
+          </mat-select>
+          <mat-error>{{ getError('organizationId') }}</mat-error>
+        </mat-form-field>
+
+        <button mat-stroked-button
+                color="primary"
+                type="button"
+                class="get-details-btn"
+                [disabled]="!selectedOrganizationId || isFetchingOrgDetails"
+                (click)="onGetOrganizationDetails()">
+          <mat-spinner diameter="18" *ngIf="isFetchingOrgDetails" style="display:inline-block;margin-right:6px"></mat-spinner>
+          <mat-icon *ngIf="!isFetchingOrgDetails">download</mat-icon>
+          {{ isFetchingOrgDetails ? 'Loading...' : 'Get Organization Details' }}
+        </button>
+
+      </div>
+
+      <mat-divider style="margin: 8px 0 20px"></mat-divider>
+
+      <!-- Company Name & Code -->
+      <div class="form-row">
+        <mat-form-field appearance="outline" class="field-wide">
+          <mat-label>Company Name <span class="required-star">*</span></mat-label>
+          <input matInput formControlName="name" placeholder="Enter company name">
+          <mat-error>{{ getError('name') }}</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Company Code <span class="required-star">*</span></mat-label>
+          <input matInput formControlName="code" placeholder="e.g. GTIS" style="text-transform:uppercase">
+          <mat-hint>Unique abbreviation</mat-hint>
+          <mat-error>{{ getError('code') }}</mat-error>
+        </mat-form-field>
+      </div>
+
+      <!-- Country & Phone -->
+      <div class="form-row">
+        <mat-form-field appearance="outline">
+          <mat-label>Country <span class="required-star">*</span></mat-label>
+          <input matInput formControlName="country" [matAutocomplete]="countryAuto" placeholder="Select country">
+          <mat-icon matSuffix>public</mat-icon>
+          <mat-autocomplete #countryAuto="matAutocomplete">
+            <mat-option *ngFor="let c of filteredCountries" [value]="c">{{ c }}</mat-option>
+          </mat-autocomplete>
+          <mat-error>{{ getError('country') }}</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Phone <span class="required-star">*</span></mat-label>
+          <input matInput formControlName="phone" placeholder="+1-555-0100">
+          <mat-icon matSuffix>phone</mat-icon>
+          <mat-error>{{ getError('phone') }}</mat-error>
+        </mat-form-field>
+      </div>
+
+      <!-- Full Address -->
+      <div class="form-row">
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Full Address <span class="required-star">*</span></mat-label>
+          <textarea matInput formControlName="fullAddress"
+                    rows="3"
+                    placeholder="Enter the full address of the company"></textarea>
+          <mat-icon matSuffix>location_on</mat-icon>
+          <mat-error>{{ getError('fullAddress') }}</mat-error>
+        </mat-form-field>
+      </div>
+
+      <!-- Audit Fields -->
+      <div class="form-row" *ngIf="isEditMode">
+        <mat-form-field appearance="outline">
+          <mat-label>Creation Date</mat-label>
+          <input matInput formControlName="creationDate" readonly>
+          <mat-icon matSuffix>calendar_today</mat-icon>
+          <mat-hint>Set automatically by the system</mat-hint>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Last Updated</mat-label>
+          <input matInput formControlName="updatingDate" readonly>
+          <mat-icon matSuffix>update</mat-icon>
+          <mat-hint>Updated automatically on save</mat-hint>
+        </mat-form-field>
+      </div>
+
+      <!-- Form Actions -->
+      <div class="form-actions">
+        <button mat-stroked-button type="button" (click)="onCancel()" [disabled]="isSaving">
+          <mat-icon>arrow_back</mat-icon> Cancel
+        </button>
+        <button mat-flat-button color="primary" type="submit" [disabled]="isSaving">
+          <mat-spinner diameter="18" *ngIf="isSaving" style="display:inline-block;margin-right:8px"></mat-spinner>
+          <mat-icon *ngIf="!isSaving">save</mat-icon>
+          {{ isSaving ? 'Saving...' : 'Save Company' }}
+        </button>
+      </div>
+
+    </form>
+  </div>
+
+</div>
